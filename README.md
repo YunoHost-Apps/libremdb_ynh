@@ -27,7 +27,7 @@ Free & open source IMDb front-end
 
 [![Automatic tests level](https://apps.yunohost.org/badge/cilevel/libremdb)](https://ci-apps.yunohost.org/ci/apps/libremdb/)
 
-🛠️ Upstream Libremdb repository: <https://github.com/zyachel/libremdb>
+🛠️ Upstream Libremdb repository: <https://github.com/darlopvil/libremdb-fork>
 
 Pull request are welcome and should target the [`testing` branch](https://github.com/YunoHost-Apps/libremdb_ynh/tree/testing).
 
