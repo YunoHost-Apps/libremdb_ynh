@@ -38,8 +38,8 @@ ram.runtime = "50M"
 
 [resources]
         [resources.sources.main]
-        url = "https://github.com/zyachel/libremdb/archive/refs/tags/v4.5.0.tar.gz"
-        sha256 = "50c363c0f7f3e60c16a406c71369dea73240cc727c7bd84999b3b5eb942a609c"
+        url = "https://github.com/darlopvil/libremdb-fork/archive/b233f4e24acfb4afbe55b7c13798832ca8068086.zip"
+        sha256 = "47617faccafef6d410f0b57c60e5c2c625ee0577395e3eaf0ca4b3a068551ff8"
         autoupdate.strategy = "latest_github_tag"
 
     [resources.ports]

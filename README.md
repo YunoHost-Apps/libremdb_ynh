@@ -19,19 +19,20 @@ Free & open source IMDb front-end
 <a href="https://github.com/YunoHost-Apps/libremdb_ynh/issues"><img height="100px" src="https://github.com/YunoHost/yunohost-artwork/raw/refs/heads/main/badges/neopossum-badges/badge_report_an_issue.svg"/></a>
 </div>
 
-
 ## Screenshots
+
 ![Screenshot of Libremdb](./doc/screenshots/screenshot.png)
 
 ## 📦 Developer info
 
 [![Automatic tests level](https://apps.yunohost.org/badge/cilevel/libremdb)](https://ci-apps.yunohost.org/ci/apps/libremdb/)
 
-🛠️ Upstream Libremdb repository: <https://github.com/zyachel/libremdb>
+🛠️ Upstream Libremdb repository: <https://github.com/darlopvil/libremdb-fork>
 
 Pull request are welcome and should target the [`testing` branch](https://github.com/YunoHost-Apps/libremdb_ynh/tree/testing).
 
 The `testing` branch can be tested using:
+
 ```
 # fresh install:
 sudo yunohost app install https://github.com/YunoHost-Apps/libremdb_ynh/tree/testing
